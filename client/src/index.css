@@ -1,0 +1,138 @@
+/* -----------------------------------------------------------
+   ESTILO GLOBAL — Versión Inmobiliaria PRO (Guapo Guapísimo)
+   ----------------------------------------------------------- */
+
+:root {
+  --color-text: #1f2937;
+  --color-muted: #6b7280;
+  --color-bg: #f3f4f6;
+  --color-white: #ffffff;
+  --color-primary: #2563eb;
+  --color-primary-dark: #1d4ed8;
+  
+  --radius-md: 0.75rem;
+  --radius-lg: 1.2rem;
+
+  --shadow-soft: 0 4px 12px rgba(0,0,0,0.06);
+  --shadow-hover: 0 8px 20px rgba(0,0,0,0.10);
+  --shadow-card: 0 5px 15px rgba(0,0,0,0.08);
+
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 16px;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* -----------------------------------------------------------
+   CONTENIDO PRINCIPAL
+   ----------------------------------------------------------- */
+body {
+  margin: 0;
+  padding: 2rem;
+}
+
+h1, h2 {
+  font-weight: 800;
+  color: #111827;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* -----------------------------------------------------------
+   BOTONES PREMIUM
+   ----------------------------------------------------------- */
+
+button {
+  background: var(--color-primary);
+  color: var(--color-white);
+  border: none;
+  padding: 0.9rem 1.6rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  margin: 0.3rem;
+  box-shadow: var(--shadow-soft);
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  background: var(--color-primary-dark);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+/* -----------------------------------------------------------
+   TARJETAS DE TRANSACCIONES 
+   ----------------------------------------------------------- */
+
+.listado-transacciones {
+  margin-top: 2rem;
+}
+
+.trans-card {
+  background: var(--color-white);
+  padding: 1.5rem;
+  border-radius: var(--radius-lg);
+  margin-bottom: 1.3rem;
+  box-shadow: var(--shadow-card);
+  border: 1px solid #e5e7eb;
+  transition: all 0.25s ease;
+}
+
+.trans-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+/* Títulos dentro de tarjetas */
+.trans-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 0.7rem;
+  color: #111827;
+}
+
+/* Campos dentro de tarjeta */
+.trans-field {
+  margin-bottom: 0.3rem;
+  font-size: 0.97rem;
+  color: var(--color-muted);
+}
+
+.trans-highlight {
+  font-weight: 600;
+  color: var(--color-primary-dark);
+}
+
+/* -----------------------------------------------------------
+   SECCIÓN DE ESTADO / ALERTAS
+   ----------------------------------------------------------- */
+
+.status-message {
+  margin-top: 1rem;
+  padding: 0.9rem 1.2rem;
+  border-radius: var(--radius-md);
+  background: #d1fae5;
+  color: #065f46;
+  border: 1px solid #6ee7b7;
+  font-size: 0.95rem;
+  box-shadow: var(--shadow-soft);
+}
+
+/* -----------------------------------------------------------
+   LIMPIEZA DE PÁGINA — Más elegante
+   ----------------------------------------------------------- */
+
+p {
+  margin: 0.3rem 0;
+  line-height: 1.5;
+}
